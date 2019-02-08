@@ -1,3 +1,5 @@
+Den här sidan ger exempel hur man kan andvända formatet shutdown [OPTION]... TIME [MESSAGE]
+
 * shutdown schema lägger linux för att stänga ner om en minut
 * shutdown -h betyder att datorn stänger av
 * shutdown -r betyder att systemet startar om
